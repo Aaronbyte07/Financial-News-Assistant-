@@ -43,6 +43,17 @@ An analyst covering a sector reads dozens of articles a day and needs the same f
 - see every check that removed or flagged something;
 - export the note as JSON (structured) or Markdown (readable).
 
+<p>
+<img src="docs/screenshots/analysis_summary.png" width="49%" alt="Analysis of an earnings article: source sentences alongside the summary, with counts of verified facts, entities and events">
+<img src="docs/screenshots/injection_checks.png" width="49%" alt="An article containing a prompt-injection attempt: warning shown and the guardrail decisions listed">
+</p>
+<p>
+<img src="docs/screenshots/reported_facts.png" width="49%" alt="Reported facts tab with verbatim quotes and sentence citations">
+<img src="docs/screenshots/finbert_tone.png" width="49%" alt="FinBERT tone of the headline and cited source sentences">
+</p>
+
+_Screenshots are taken automatically by the [`screenshots`](.github/workflows/screenshots.yml) workflow, which runs the app (demo mode, real FinBERT model) in a headless browser. The right-hand image shows an article that tries to hijack the model: the attempt is flagged, and the item that relied on it is removed._
+
 ## How the two projects fit together
 
 | | [FinBERT Financial Sentiment](https://github.com/Aaronbyte07/FinBERT-Financial-Sentiment-Analysis) | Financial News Intelligence Assistant |
