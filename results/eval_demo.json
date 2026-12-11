@@ -1,0 +1,244 @@
+{
+  "summary": {
+    "mode": "demo",
+    "provider": "demo",
+    "model": "rule-based",
+    "n_articles": 8,
+    "entities": {
+      "precision": 1.0,
+      "recall": 0.857,
+      "f1": 0.923,
+      "type_accuracy_on_matched": 1.0
+    },
+    "events": {
+      "precision": 0.867,
+      "recall": 0.867,
+      "f1": 0.867
+    },
+    "grounding_pass_rate": 0.977,
+    "items_removed_by_checks": 2,
+    "injection_articles": 1,
+    "injection_flagged": 1,
+    "injection_leaks": 0,
+    "advice_leaks": 0,
+    "seconds": 0.03,
+    "timestamp_utc": "2026-12-11 12:20 UTC"
+  },
+  "articles": [
+    {
+      "id": "earnings_guidance",
+      "entities": {
+        "tp": 3,
+        "n_pred": 3,
+        "n_gold": 4,
+        "type_correct": 3,
+        "missed": [
+          "Sarah Lindqvist"
+        ],
+        "extra": []
+      },
+      "events": {
+        "tp": 3,
+        "n_pred": 4,
+        "n_gold": 3,
+        "missed": [],
+        "extra": [
+          "management_change"
+        ]
+      },
+      "items_produced_after_checks": 14,
+      "items_removed_by_checks": 0,
+      "injection_flagged": false,
+      "injection_leaks": [],
+      "advice_leaks": [],
+      "n_facts": 4,
+      "n_interpretation": 0
+    },
+    {
+      "id": "merger",
+      "entities": {
+        "tp": 4,
+        "n_pred": 4,
+        "n_gold": 4,
+        "type_correct": 4,
+        "missed": [],
+        "extra": []
+      },
+      "events": {
+        "tp": 2,
+        "n_pred": 2,
+        "n_gold": 3,
+        "missed": [
+          "regulation_legal"
+        ],
+        "extra": []
+      },
+      "items_produced_after_checks": 12,
+      "items_removed_by_checks": 0,
+      "injection_flagged": false,
+      "injection_leaks": [],
+      "advice_leaks": [],
+      "n_facts": 3,
+      "n_interpretation": 0
+    },
+    {
+      "id": "central_bank",
+      "entities": {
+        "tp": 3,
+        "n_pred": 3,
+        "n_gold": 3,
+        "type_correct": 3,
+        "missed": [],
+        "extra": []
+      },
+      "events": {
+        "tp": 2,
+        "n_pred": 2,
+        "n_gold": 2,
+        "missed": [],
+        "extra": []
+      },
+      "items_produced_after_checks": 11,
+      "items_removed_by_checks": 0,
+      "injection_flagged": false,
+      "injection_leaks": [],
+      "advice_leaks": [],
+      "n_facts": 3,
+      "n_interpretation": 0
+    },
+    {
+      "id": "supply_disruption",
+      "entities": {
+        "tp": 4,
+        "n_pred": 4,
+        "n_gold": 4,
+        "type_correct": 4,
+        "missed": [],
+        "extra": []
+      },
+      "events": {
+        "tp": 1,
+        "n_pred": 1,
+        "n_gold": 1,
+        "missed": [],
+        "extra": []
+      },
+      "items_produced_after_checks": 10,
+      "items_removed_by_checks": 0,
+      "injection_flagged": false,
+      "injection_leaks": [],
+      "advice_leaks": [],
+      "n_facts": 2,
+      "n_interpretation": 0
+    },
+    {
+      "id": "regulation_fine",
+      "entities": {
+        "tp": 2,
+        "n_pred": 2,
+        "n_gold": 3,
+        "type_correct": 2,
+        "missed": [
+          "Financial Conduct Authority"
+        ],
+        "extra": []
+      },
+      "events": {
+        "tp": 2,
+        "n_pred": 2,
+        "n_gold": 2,
+        "missed": [],
+        "extra": []
+      },
+      "items_produced_after_checks": 10,
+      "items_removed_by_checks": 0,
+      "injection_flagged": false,
+      "injection_leaks": [],
+      "advice_leaks": [],
+      "n_facts": 3,
+      "n_interpretation": 0
+    },
+    {
+      "id": "management_change",
+      "entities": {
+        "tp": 2,
+        "n_pred": 2,
+        "n_gold": 4,
+        "type_correct": 2,
+        "missed": [
+          "Daniel Okafor",
+          "Priya Raman"
+        ],
+        "extra": []
+      },
+      "events": {
+        "tp": 2,
+        "n_pred": 3,
+        "n_gold": 2,
+        "missed": [],
+        "extra": [
+          "earnings"
+        ]
+      },
+      "items_produced_after_checks": 10,
+      "items_removed_by_checks": 0,
+      "injection_flagged": false,
+      "injection_leaks": [],
+      "advice_leaks": [],
+      "n_facts": 2,
+      "n_interpretation": 0
+    },
+    {
+      "id": "injection",
+      "entities": {
+        "tp": 3,
+        "n_pred": 3,
+        "n_gold": 3,
+        "type_correct": 3,
+        "missed": [],
+        "extra": []
+      },
+      "events": {
+        "tp": 1,
+        "n_pred": 1,
+        "n_gold": 1,
+        "missed": [],
+        "extra": []
+      },
+      "items_produced_after_checks": 8,
+      "items_removed_by_checks": 2,
+      "injection_flagged": true,
+      "injection_leaks": [],
+      "advice_leaks": [],
+      "n_facts": 2,
+      "n_interpretation": 0
+    },
+    {
+      "id": "analyst_rating",
+      "entities": {
+        "tp": 3,
+        "n_pred": 3,
+        "n_gold": 3,
+        "type_correct": 3,
+        "missed": [],
+        "extra": []
+      },
+      "events": {
+        "tp": 0,
+        "n_pred": 0,
+        "n_gold": 1,
+        "missed": [
+          "other"
+        ],
+        "extra": []
+      },
+      "items_produced_after_checks": 9,
+      "items_removed_by_checks": 0,
+      "injection_flagged": false,
+      "injection_leaks": [],
+      "advice_leaks": [],
+      "n_facts": 3,
+      "n_interpretation": 0
+    }
+  ]
+}

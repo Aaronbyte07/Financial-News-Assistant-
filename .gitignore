@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.key
+*.pem
+credentials*.json
+
+# Model caches
+.cache/
+hf_cache/
+*.safetensors
+*.bin
+
+# Local outputs
+outputs/
+*.log
+.DS_Store
+.vscode/
+.idea/

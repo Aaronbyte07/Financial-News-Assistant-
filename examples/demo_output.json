@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-11T12:20:49Z",
+  "mode": "demo",
+  "provider": "demo",
+  "model": "rule-based",
+  "prompt_version": "n/a",
+  "source": {
+    "title": "Northwind Energy lifts outlook after strong third quarter",
+    "source_type": "text",
+    "reference": "pasted text",
+    "retrieved_at": "2026-12-11T12:20:49Z",
+    "n_sentences": 6,
+    "n_characters": 656,
+    "truncated": false
+  },
+  "headline": "Northwind Energy lifts outlook after strong third quarter",
+  "summary": [
+    {
+      "text": "Northwind Energy lifts outlook after strong third quarter",
+      "sentence_ids": [
+        "S1"
+      ]
+    },
+    {
+      "text": "Northwind Energy plc (LSE: NWE) said on Tuesday that third-quarter revenue rose 12% to £4.1 billion, helped by higher Brent crude prices and stronger refining margins.",
+      "sentence_ids": [
+        "S2"
+      ]
+    },
+    {
+      "text": "Shares in the company rose 4% in early trading in London, while the FTSE 100 was flat.",
+      "sentence_ids": [
+        "S6"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Northwind Energy plc",
+      "type": "company",
+      "ticker": "NWE",
+      "sentence_ids": [
+        "S2"
+      ]
+    },
+    {
+      "name": "Brent",
+      "type": "commodity",
+      "ticker": null,
+      "sentence_ids": [
+        "S2"
+      ]
+    },
+    {
+      "name": "FTSE 100",
+      "type": "index",
+      "ticker": null,
+      "sentence_ids": [
+        "S6"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "category": "earnings",
+      "description": "Northwind Energy plc (LSE: NWE) said on Tuesday that third-quarter revenue rose 12% to £4.1 billion, helped by higher Brent crude prices and stronger refining margins.",
+      "sentence_ids": [
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "category": "guidance",
+      "description": "Northwind Energy lifts outlook after strong third quarter",
+      "sentence_ids": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "category": "management_change",
+      "description": "Chief executive Sarah Lindqvist said demand for jet fuel had recovered faster than expected.",
+      "sentence_ids": [
+        "S5"
+      ]
+    },
+    {
+      "category": "capital_markets",
+      "description": "It also announced a £500 million share buyback, to be completed by the end of March.",
+      "sentence_ids": [
+        "S4"
+      ]
+    }
+  ],
+  "reported_facts": [
+    {
+      "statement": "Northwind Energy plc (LSE: NWE) said on Tuesday that third-quarter revenue rose 12% to £4.1 billion, helped by higher Brent crude prices and stronger refining margins.",
+      "quote": "Northwind Energy plc (LSE: NWE) said on Tuesday that third-quarter revenue rose 12% to £4.1 billion, helped by higher Brent crude prices and stronger refining margins.",
+      "sentence_ids": [
+        "S2"
+      ]
+    },
+    {
+      "statement": "The company raised its full-year guidance for operating profit to between £1.6 billion and £1.7 billion, up from a previous range of £1.4 billion to £1.5 billion.",
+      "quote": "The company raised its full-year guidance for operating profit to between £1.6 billion and £1.7 billion, up from a previous range of £1.4 billion to £1.5 billion.",
+      "sentence_ids": [
+        "S3"
+      ]
+    },
+    {
+      "statement": "It also announced a £500 million share buyback, to be completed by the end of March.",
+      "quote": "It also announced a £500 million share buyback, to be completed by the end of March.",
+      "sentence_ids": [
+        "S4"
+      ]
+    },
+    {
+      "statement": "Shares in the company rose 4% in early trading in London, while the FTSE 100 was flat.",
+      "quote": "Shares in the company rose 4% in early trading in London, while the FTSE 100 was flat.",
+      "sentence_ids": [
+        "S6"
+      ]
+    }
+  ],
+  "interpretation": [],
+  "sentiment": {
+    "status": "unavailable",
+    "model": null,
+    "note": "FinBERT not enabled for this run.",
+    "headline": null,
+    "sentences": [],
+    "counts": {}
+  },
+  "guardrails": [],
+  "warnings": [
+    "Demo mode: no LLM was called. Output comes from keyword rules and the article's own sentences, and contains no AI interpretation."
+  ],
+  "disclaimer": "Research aid only. Demo mode: output comes from keyword rules and sentences copied from the article, not from an AI model. Nothing here is investment advice or a forecast of prices."
+}

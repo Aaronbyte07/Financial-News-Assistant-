@@ -1,0 +1,5 @@
+# Optional: FinBERT tone of source sentences, reusing the companion package
+# https://github.com/Aaronbyte07/FinBERT-Financial-Sentiment-Analysis
+# For a much smaller CPU-only torch, first run:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+finbert-sentiment @ git+https://github.com/Aaronbyte07/FinBERT-Financial-Sentiment-Analysis.git

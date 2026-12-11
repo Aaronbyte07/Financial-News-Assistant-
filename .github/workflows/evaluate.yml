@@ -1,0 +1,48 @@
+name: evaluate
+
+# Runs scripts/evaluate.py on eval/articles.json and commits the results.
+# Demo mode always runs. LLM mode runs only if the repository secret
+# ANTHROPIC_API_KEY is set (Settings > Secrets and variables > Actions).
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "scripts/evaluate.py"
+      - "eval/**"
+      - ".github/workflows/evaluate.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: evaluate
+  cancel-in-progress: false
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Demo mode
+        run: python scripts/evaluate.py --mode demo
+      - name: LLM mode (only if a key is configured)
+        if: env.ANTHROPIC_API_KEY != ''
+        run: python scripts/evaluate.py --mode llm
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update evaluation results from CI run ${{ github.run_id }}"
+          git pull --rebase origin main
+          git push origin HEAD:main
